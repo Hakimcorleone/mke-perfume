@@ -1,0 +1,6 @@
+:HL["/mke-perfume/_next/static/chunks/0tu4urxrh_qtm.css","style"]
+:HC["/",""]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"oud-ivoire","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"product","h":262240,"c":"$Q2"}]]
+0:{"b":"iAvXFewPrx1UMzctkQvvg","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

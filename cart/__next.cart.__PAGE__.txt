@@ -1,0 +1,48 @@
+1:"$Sreact.fragment"
+2:"/mke-perfume/_next/static/chunks/0f15vhvrdrsux.js"
+3:"/mke-perfume/_next/static/chunks/06cksjoeobgtv.js"
+4:"/mke-perfume/_next/static/chunks/192evfyqpyto5.js"
+5:"/mke-perfume/_next/static/chunks/2519st6-u5l8t.js"
+6:"/mke-perfume/_next/static/chunks/24wqj6fz5n2k1.js"
+7:I[99677,["$2","$3","$4","$5","$6"],"CartProvider"]
+8:I[3020,["$2","$3","$4","$5","$6"],"SiteHeader"]
+9:I[39756,["$2","$3","$4","$5","$6"],"default"]
+a:I[37457,["$2","$3","$4","$5","$6"],"default"]
+b:I[22016,["$2","$3","$4","$5","$6"],""]
+:HL["/mke-perfume/_next/static/chunks/0tu4urxrh_qtm.css","style"]
+12:X
+16:X
+16:C
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L18","p":"$@19","v":null,"s":"$12"}}]]
+13:[["children",{"s":"cart","h":96,"d":{"r":"$L14","p":"$@15","v":"$16","s":"$12"},"c":"$Q17"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/mke-perfume/_next/static/chunks/0tu4urxrh_qtm.css","precedence":"next"}],["$","script","script-0",{"src":"/mke-perfume/_next/static/chunks/0f15vhvrdrsux.js","async":true}],["$","script","script-1",{"src":"/mke-perfume/_next/static/chunks/06cksjoeobgtv.js","async":true}],["$","script","script-2",{"src":"/mke-perfume/_next/static/chunks/192evfyqpyto5.js","async":true}],["$","script","script-3",{"src":"/mke-perfume/_next/static/chunks/2519st6-u5l8t.js","async":true}],["$","script","script-4",{"src":"/mke-perfume/_next/static/chunks/24wqj6fz5n2k1.js","async":true}]],["$","html",null,{"lang":"en-MY","children":["$","body",null,{"className":"flex min-h-dvh flex-col","children":[["$","a",null,{"href":"#content","className":"sr-only z-[60] bg-foreground px-4 py-3 text-xs tracking-[0.1em] text-background uppercase focus:not-sr-only focus:fixed focus:top-2 focus:left-2","children":"Skip to content"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Store\",\"@id\":\"https://hakimcorleone.github.io/mke-perfume/#store\",\"name\":\"MKE Perfume\",\"url\":\"https://hakimcorleone.github.io/mke-perfume\",\"logo\":\"https://hakimcorleone.github.io/mke-perfume/apple-icon.png\",\"image\":\"https://hakimcorleone.github.io/mke-perfume/og.jpg\",\"description\":\"Fine fragrance made in Malaysia. Eight signature scents in 30, 50 and 100 ml, a discovery set to try at home, and gift sets for weddings and companies.\",\"slogan\":\"Fine fragrance for every day\",\"areaServed\":{\"@type\":\"Country\",\"name\":\"Malaysia\"},\"currenciesAccepted\":\"MYR\",\"paymentAccepted\":\"FPX, DuitNow QR, e-Wallet, Visa, Mastercard\"},{\"@type\":\"WebSite\",\"@id\":\"https://hakimcorleone.github.io/mke-perfume/#website\",\"url\":\"https://hakimcorleone.github.io/mke-perfume\",\"name\":\"MKE Perfume\",\"inLanguage\":\"en-MY\",\"publisher\":{\"@id\":\"https://hakimcorleone.github.io/mke-perfume/#store\"}}]}"}}],["$","$L7",null,{"children":[["$","$L8",null,{}],["$","main",null,{"id":"content","className":"flex-1","children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","div",null,{"className":"page-in","children":["$","$La",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":[[["$","div",null,{"className":"px-site grid justify-items-center gap-5 py-[clamp(72px,11vw,140px)] text-center","children":[["$","span",null,{"className":"cap text-taupe","children":"Error 404"}],["$","h1",null,{"className":"display text-[clamp(40px,5vw,72px)]","children":["This page has ",["$","span",null,{"className":"display-italic","children":"evaporated."}]]}],["$","p",null,{"className":"max-w-[30em] text-muted-foreground","children":"It may have moved, or never existed. The collection is still here."}],["$","div",null,{"className":"flex flex-wrap justify-center gap-2","children":[["$","$Lb",null,{"href":"/shop/","children":"Shop perfumes","data-slot":"button","className":"inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap transition-[color,background-color,border-color,opacity] outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4 border border-primary bg-primary text-primary-foreground hover:opacity-85 min-h-12 px-6 text-[13px] font-semibold uppercase tracking-[0.06em]","ref":null}],["$","$Lb",null,{"href":"/","children":"Home","data-slot":"button","className":"inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap transition-[color,background-color,border-color,opacity] outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4 border border-border bg-transparent hover:border-foreground min-h-12 px-6 text-[13px] font-semibold uppercase tracking-[0.06em]","ref":null}]]}]]}],"$Lc"],[]]}]}],"$Ld","$Le","$Lf","$L10"]}]]}]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":"$L1a","p":"$@1b","v":null,"s":"$12"}},"u":"$@1c","b":"iAvXFewPrx1UMzctkQvvg"}
+1d:"/mke-perfume/_next/static/chunks/40f6rb-ep5zfs.js"
+1e:I[55730,["$2","$3","$4","$5","$6","$1d"],"ProductRail"]
+1f:I[58068,["$2","$3","$4","$5","$6"],"SiteFooter"]
+20:I[80252,["$2","$3","$4","$5","$6"],"CartSheet"]
+21:I[73761,["$2","$3","$4","$5","$6"],"WhatsAppButton"]
+22:I[73761,["$2","$3","$4","$5","$6"],"CursorLabel"]
+23:I[80252,["$2","$3","$4","$5","$6"],"CartPage"]
+24:I[97367,["$2","$3","$4","$5","$6"],"OutletBoundary"]
+25:"$Sreact.suspense"
+27:"ViewportBoundary"
+28:I[97367,["$2","$3","$4","$5","$6"],"$27"]
+29:"MetadataBoundary"
+2a:I[97367,["$2","$3","$4","$5","$6"],"$29"]
+2b:I[27201,["$2","$3","$4","$5","$6"],"IconMark"]
+c:["$","div",null,{"className":"border-t border-border","children":["$","$L1e",null,{"title":"Popular","eyebrow":"Shop"}]}]
+d:["$","$L1f",null,{}]
+e:["$","$L20",null,{}]
+f:["$","$L21",null,{}]
+10:["$","$L22",null,{}]
+14:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}]
+18:["$","$1","c",{"children":[[["$","div",null,{"className":"px-site border-b border-border pt-[clamp(20px,3vw,36px)] pb-[clamp(36px,6vw,80px)] text-center","children":["$undefined","$undefined",["$","h1",null,{"className":"display mx-auto max-w-[18ch] text-[clamp(38px,5vw,68px)]","children":"Your bag"}],"$undefined"]}],["$","$L23",null,{}]],null,["$","$L24",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]]}]
+1a:["$","$1","h",{"children":[null,["$","$L28",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#fdfbf7"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","$L2a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Your bag · MKE Perfume"}],["$","meta","1",{"name":"description","content":"Fine fragrance made in Malaysia. Eight signature scents in 30, 50 and 100 ml, a discovery set to try at home, and gift sets for weddings and companies."}],["$","meta","2",{"name":"application-name","content":"MKE Perfume"}],["$","link","3",{"rel":"manifest","href":"/mke-perfume/manifest.webmanifest"}],["$","meta","4",{"name":"keywords","content":"perfume Malaysia,local perfume,eau de parfum,perfume gift,discovery set,wedding door gift perfume,corporate gift perfume"}],["$","meta","5",{"name":"robots","content":"noindex"}],["$","meta","6",{"name":"category","content":"shopping"}],["$","meta","7",{"name":"format-detection","content":"telephone=no"}],["$","meta","8",{"property":"og:title","content":"MKE Perfume · Fine fragrance for every day"}],["$","meta","9",{"property":"og:description","content":"Fine fragrance made in Malaysia. Eight signature scents in 30, 50 and 100 ml, a discovery set to try at home, and gift sets for weddings and companies."}],["$","meta","10",{"property":"og:url","content":"https://hakimcorleone.github.io/mke-perfume/"}],["$","meta","11",{"property":"og:site_name","content":"MKE Perfume"}],["$","meta","12",{"property":"og:locale","content":"en_MY"}],["$","meta","13",{"property":"og:image","content":"https://hakimcorleone.github.io/mke-perfume/og.jpg"}],["$","meta","14",{"property":"og:image:alt","content":"MKE Perfume"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"MKE Perfume · Fine fragrance for every day"}],["$","meta","18",{"name":"twitter:description","content":"Fine fragrance made in Malaysia. Eight signature scents in 30, 50 and 100 ml, a discovery set to try at home, and gift sets for weddings and companies."}],["$","meta","19",{"name":"twitter:image","content":"https://hakimcorleone.github.io/mke-perfume/og.jpg"}],["$","link","20",{"rel":"icon","href":"/mke-perfume/icon.svg?icon.0oaq3y5zh_0q9.svg","sizes":"any","type":"image/svg+xml"}],["$","link","21",{"rel":"apple-touch-icon","href":"/mke-perfume/apple-icon.png?apple-icon.3w92_vr6nor1s.png","sizes":"180x180","type":"image/png"}],["$","$L2b","22",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+26:null
+1c:true
+12:300
+12:C
+15:"$undefined"
+1b:"$undefined"
+19:"$undefined"
+11:"$undefined"
