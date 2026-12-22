@@ -1,0 +1,200 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@fontsource-variable/jost/index.css";
+@import "@fontsource-variable/cormorant-garamond/index.css";
+@import "@fontsource-variable/cormorant-garamond/wght-italic.css";
+
+/* MKE palette: cream whites, charcoal ink, taupe. No accent colour; luxury comes from space and type.
+   Token names follow shadcn/ui so the ui/ components pick them up. */
+:root {
+  --radius: 0rem;
+  --background: #fdfbf7;
+  --foreground: #1c1915;
+  --card: #f8f3ec;
+  --card-foreground: #1c1915;
+  --popover: #fdfbf7;
+  --popover-foreground: #1c1915;
+  --primary: #1c1915;
+  --primary-foreground: #fdfbf7;
+  --secondary: #f1e9de;
+  --secondary-foreground: #1c1915;
+  --muted: #f8f3ec;
+  --muted-foreground: #74685a;
+  --taupe: #8a7d6d;
+  --accent: #f1e9de;
+  --accent-foreground: #1c1915;
+  --destructive: #9b3a2a;
+  --border: #e7ddd0;
+  --input: #e7ddd0;
+  --ring: #1c1915;
+  --ink: #1c1915;
+  --ink-foreground: #fdfbf7;
+  --photo: #f1e9de;
+}
+
+@theme inline {
+  --font-sans: "Jost Variable", system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond Variable", "Times New Roman", serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-taupe: var(--taupe);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ink: var(--ink);
+  --color-ink-foreground: var(--ink-foreground);
+  --color-photo: var(--photo);
+  --radius-sm: var(--radius);
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius);
+  --radius-xl: var(--radius);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 76px;
+  }
+  html,
+  body {
+    overflow-x: clip;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-size: 14.5px;
+    line-height: 1.65;
+    font-weight: 350;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Small spaced capitals for labels, menu and buttons. */
+@utility wide {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-weight: 450;
+}
+@utility cap {
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+}
+/* Editorial serif. font-size-adjust lifts Cormorant's small x-height. */
+@utility display {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size-adjust: 0.5;
+  line-height: 1.12 !important;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+@utility display-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size-adjust: 0.5;
+}
+@utility px-site {
+  padding-inline: clamp(16px, 3vw, 48px);
+}
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+}
+@keyframes hero-zoom {
+  from {
+    transform: scale(1.08);
+  }
+}
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+@keyframes img-reveal {
+  from {
+    clip-path: inset(12% 8% 12% 8%);
+    transform: scale(1.1);
+  }
+}
+@keyframes float {
+  50% {
+    transform: translateY(-6px);
+  }
+}
+@utility reveal {
+  @supports (animation-timeline: view()) {
+    animation: reveal-up linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+  }
+}
+@utility reveal-img {
+  @supports (animation-timeline: view()) {
+    animation: img-reveal linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+  }
+}
+@utility hero-zoom {
+  animation: hero-zoom 2.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@utility marquee {
+  animation: marquee 44s linear infinite;
+}
+@utility page-in {
+  animation: page-in 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@utility float {
+  animation: float 6s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal-img,
+  .hero-zoom,
+  .marquee,
+  .page-in,
+  .float {
+    animation: none !important;
+  }
+}
